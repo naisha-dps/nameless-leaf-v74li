@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Static Template</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <h1>JOB APPLICATION</h1>
+    <form
+      action="form.php"
+      name="myForm"
+      onsubmit="return validateform()"
+      method="POST"
+    >
+      <div class="the">
+        <label for="name">Name</label>
+        <input type="text" name="name" id="name" placeholder="John Doe" />
+      </div>
+      <div class="the">
+        <label for="email">Email</label>
+        <input
+          type="email"
+          name="email"
+          id="email"
+          placeholder="johndoe@gmail.com"
+        />
+      </div>
+      <div class="the">
+        <label for="Year">Year of Graduation</label>
+        <input type="number" name="Year" max="2025" min="1990" id="Year"/>
+      </div>
+      <div class="the">
+        <label for="work">Why do you want to work with us?</label>
+        <br />
+        <input
+          name="Feel"
+          id="Feel"
+          placeholder="I want to with this organization because..."
+          required=""
+        ></input
+        >
+      </div>
+      <div class="the">
+        <label for="Department">Department</label>
+        <select name="know" id="know">
+          <option value="" selected="">Select your department</option>
+          <option value="Engineering">Engineering</option>
+          <option value="Sales">Sales</option>
+          <option value="Marketing">Marketing</option>
+          <option value="Administration">Administration</option>
+        </select>
+      </div>
+      <div class="the">
+        <button type="submit">Submit</button>
+      </div>
+    </form>
+    <script src="app.js"></script>
+  </body>
+</html>
